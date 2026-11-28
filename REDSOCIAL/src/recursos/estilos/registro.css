@@ -1,0 +1,96 @@
+.contenedor-registro {
+    width: min(100%, 440px);
+    margin: clamp(16px, 4vh, 40px) auto;
+    padding: clamp(22px, 3.5vw, 34px);
+    background-color: #1b0509;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.titulo-registro {
+    margin: 0 0 20px;
+    text-align: center;
+    font-size: clamp(22px, 3vw, 30px);
+    color: #ffffff;
+}
+
+.grupo-campo {
+    margin-bottom: 14px;
+}
+
+.grupo-campo label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #f8fafc;
+    margin-bottom: 5px;
+}
+
+.grupo-campo input,
+.grupo-campo select {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    color: #ffffff;
+    background-color: #2b0810;
+    border: none;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease;
+}
+
+.grupo-campo input:focus,
+.grupo-campo select:focus {
+    background-color: #3b0a14;
+    outline: none;
+}
+
+.grupo-campo select option {
+    background-color: #1b0509;
+    color: #ffffff;
+}
+
+.boton-enviar {
+    width: 100%;
+    background-color: #520e1c;
+    color: #ffffff;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.boton-enviar:hover {
+    background-color: #6b1325;
+    transform: translateY(-1px);
+}
+
+.boton-enviar:active {
+    transform: scale(0.98);
+}
+
+.pie-registro {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: rgba(248, 250, 252, 0.78);
+}
+
+.pie-registro p {
+    margin: 0;
+}
+
+.pie-registro a {
+    color: #fda4af;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.pie-registro a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}

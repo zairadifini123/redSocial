@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - Pictexius</title>
+    <link rel="stylesheet" href="./src/recursos/estilos/estilos.css">
+    <link rel="stylesheet" href="./src/recursos/estilos/chat.css">
+</head>
+<body>
+    <header class="encabezado-principal">
+        <div class="navegacion">
+            <a href="./index.html">
+                <img src="./src/recursos/imagenes/casa.png" alt="Inicio">
+            </a>
+            <a href="./buscar.html">
+                <img src="./src/recursos/imagenes/lupa.png" alt="Buscar">
+            </a>
+            <a href="./chat.html" class="activo">
+                <img src="./src/recursos/imagenes/sobre.png" alt="Chat">
+            </a>
+            <a href="./notificaciones.html">
+                <img src="./src/recursos/imagenes/campana.png" alt="Notificaciones">
+            </a>
+            <a href="./login.html">
+                <img src="./src/recursos/imagenes/usuario.png" alt="Perfil">
+            </a>
+        </div>
+    </header>
+
+    <main class="contenido-principal">
+        <div class="envoltorio-chat">
+            <a href="./index.html" class="boton-volver">
+                <img src="./src/recursos/imagenes/casa.png" alt="Volver">
+                <span>Volver</span>
+            </a>
+
+            <div class="contenedor-chat">
+                <div class="cabecera-chat">
+                    Chat con Usuario Ejemplo
+                </div>
+
+                <div class="mensajes-chat" id="mensajesChat">
+                    <div class="mensaje mensaje-ajeno">
+                        <strong>Usuario Ejemplo:</strong><br>
+                        Hola, ¿todo bien por ahí?<br>
+                        <small>2026-11-28 20:10:00</small>
+                    </div>
+
+                    <div class="mensaje mensaje-propio">
+                        <strong>Vos:</strong><br>
+                        Todo bien, acomodando el diseño de Pictexius.<br>
+                        <small>2026-11-28 20:11:00</small>
+                        <span class="tilde-leido">&#10003;&#10003;</span>
+                    </div>
+                </div>
+
+                <div class="entrada-chat">
+                    <form class="formulario-chat" action="./chat.html" method="post" enctype="multipart/form-data">
+                        <button type="button" class="boton-adjuntar" id="botonAdjuntar" aria-label="Adjuntar imagen">📎</button>
+                        <input type="file" name="imagen" id="imagen" class="input-archivo" accept="image/*">
+                        <div id="vistaPreviaImagen" class="vista-previa-imagen"></div>
+                        <textarea name="mensaje" placeholder="Escribí tu mensaje..."></textarea>
+                        <button type="submit" class="boton-enviar-mensaje">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="pie-principal">
+        <p>Red Social</p>
+    </footer>
+
+    <script src="./src/recursos/js/chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil - Pictexius</title>
+    <link rel="stylesheet" href="./src/recursos/estilos/estilos.css">
+    <link rel="stylesheet" href="./src/recursos/estilos/perfil.css">
+</head>
+<body>
+    <header class="encabezado-principal">
+        <div class="navegacion">
+            <a href="./index.html">
+                <img src="./src/recursos/imagenes/casa.png" alt="Inicio">
+            </a>
+            <a href="./buscar.html">
+                <img src="./src/recursos/imagenes/lupa.png" alt="Buscar">
+            </a>
+            <a href="./chat.html">
+                <img src="./src/recursos/imagenes/sobre.png" alt="Chat">
+            </a>
+            <a href="./notificaciones.html">
+                <img src="./src/recursos/imagenes/campana.png" alt="Notificaciones">
+            </a>
+            <a href="./perfil.html" class="activo">
+                <img src="./src/recursos/imagenes/usuario.png" alt="Perfil">
+            </a>
+        </div>
+    </header>
+
+    <main class="contenido-principal">
+        <div class="contenedor-perfil">
+            <section class="cabecera-perfil">
+                <div class="datos-perfil">
+                    <div class="avatar-perfil">
+                        <img src="./src/recursos/imagenes/usuario.png" alt="Foto de perfil" class="foto-perfil">
+                        <a href="./editar_foto.html" class="editar-avatar" aria-label="Editar foto">
+                            <img src="./src/recursos/imagenes/lapiz.png" alt="Editar foto">
+                        </a>
+                    </div>
+
+                    <div class="identidad-perfil">
+                        <h1 class="nombre-perfil">Usuario Ejemplo</h1>
+                        <p class="usuario-perfil">@usuario_ejemplo</p>
+                    </div>
+                </div>
+
+                <div class="estadisticas-perfil">
+                    <div class="estadistica">
+                        <a href="./seguidores.html" class="numero-estadistica">0</a>
+                        <span class="etiqueta-estadistica">Seguidores</span>
+                    </div>
+                    <div class="estadistica">
+                        <a href="./seguidos.html" class="numero-estadistica">0</a>
+                        <span class="etiqueta-estadistica">Seguidos</span>
+                    </div>
+                </div>
+
+                <div class="acciones-perfil">
+                    <a href="./cerrarsesion.html" class="boton-cerrar-sesion">Cerrar sesión</a>
+                    <a href="./publicaciones.html" class="boton-nueva-publicacion" aria-label="Agregar publicación">
+                        <img src="./src/recursos/imagenes/mas.png" alt="Agregar publicación">
+                    </a>
+                </div>
+            </section>
+
+            <section class="lista-publicaciones">
+                <article class="publicacion">
+                    <div class="encabezado-publicacion">
+                        <img src="./src/recursos/imagenes/usuario.png" alt="Foto de perfil" class="avatar-publicacion">
+                        <p class="usuario-publicacion">@usuario_ejemplo</p>
+
+                        <div class="menu-desplegable">
+                            <button type="button" class="boton-menu-publicacion" aria-label="Opciones de publicación">⋮</button>
+                            <div class="contenido-menu">
+                                <a href="./editar.html">Editar</a>
+                                <a href="./eliminar.html">Eliminar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="texto-publicacion">Primera publicación de prueba en el perfil.</p>
+                    <div class="fecha-publicacion">2026-11-28 20:50:00</div>
+
+                    <div class="acciones-publicacion">
+                        <button type="button" class="boton-accion boton-me-gusta" data-id="1">
+                            <img src="./src/recursos/imagenes/like.png" alt="Me gusta">
+                            <span class="contador" id="contador-likes-1">0</span>
+                        </button>
+
+                        <a href="./subir_comentarios.html" class="boton-accion">
+                            <img src="./src/recursos/imagenes/comentario.png" alt="Comentarios">
+                            <span class="contador" id="contador-comentarios-1">0</span>
+                        </a>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <footer class="pie-principal">
+        <p>Red Social</p>
+    </footer>
+
+    <script src="./src/recursos/js/perfil.js"></script>
+</body>
+</html>

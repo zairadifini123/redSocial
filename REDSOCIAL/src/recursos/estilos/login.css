@@ -1,0 +1,65 @@
+.contenedor-bienvenida {
+    max-width: 520px;
+    margin: clamp(32px, 8vh, 80px) auto;
+    padding: clamp(28px, 4vw, 44px) clamp(20px, 4vw, 36px);
+    background-color: #1b0509;
+    border-radius: 14px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.titulo-bienvenida {
+    margin: 0;
+    font-size: clamp(28px, 4vw, 40px);
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.subtitulo-bienvenida {
+    margin: 12px 0 0;
+    font-size: 15px;
+    color: rgba(248, 250, 252, 0.78);
+}
+
+.botones-bienvenida {
+    margin-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+}
+
+.boton-acceso {
+    text-decoration: none;
+    padding: 13px 26px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: transform 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.boton-acceso:hover {
+    transform: translateY(-2px);
+}
+
+.boton-acceso:active {
+    transform: scale(0.97);
+}
+
+.boton-principal {
+    background-color: #520e1c;
+    color: #ffffff;
+}
+
+.boton-principal:hover {
+    background-color: #6b1325;
+}
+
+.boton-secundario {
+    background-color: #2b0810;
+    color: #f8fafc;
+}
+
+.boton-secundario:hover {
+    background-color: #3b0a14;
+}

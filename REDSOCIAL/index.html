@@ -3,22 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Listado de Archivos</title>
+    <title>Inicio</title>
+    <link rel="stylesheet" href="./src/recursos/estilos/estilos.css">
+    <link rel="stylesheet" href="./src/recursos/estilos/index.css">
 </head>
 <body>
-    <h1>Bienvenido al listado de archivos</h1>
-    <ul>
-        <!-- Enlace a un archivo HTML -->
-        <li><a href="bienvenido.html">bienvenido.html</a></li>
-        <li><a href="cerrarsesion.php">cerrarsesion.php</a></li>
-        <li><a href="iniciosesion.html">iniciosesion.html</a></li>
-        <li><a href="iniciosesion.php" >iniciosesion.php</a></li>
-        <li><a href="perfil.html">perfil.html</a></li>
-        <li><a href="seguidores.php">seguidores.php</a></li>
-        <li><a href="crear_publicacion.php">crear_publicacion.php</a></li>
-        <li><a href="conexion.php">conexion.php</a></li>
-        <li><a href="registro.php">registro.php</a></li>
-        <!-- Agrega más enlaces según tus archivos -->
-    </ul>
+    <header class="encabezado-principal">
+        <div class="navegacion">
+            <a href="./index.html" class="activo">
+                <img src="./src/recursos/imagenes/casa.png" alt="Inicio">
+            </a>
+            <a href="./buscar.html">
+                <img src="./src/recursos/imagenes/lupa.png" alt="Buscar">
+            </a>
+            <a href="./chat.html">
+                <img src="./src/recursos/imagenes/sobre.png" alt="Chat">
+            </a>
+            <a href="./notificaciones.html">
+                <img src="./src/recursos/imagenes/campana.png" alt="Notificaciones">
+            </a>
+            <a href="./login.html">
+                <img src="./src/recursos/imagenes/usuario.png" alt="Perfil">
+            </a>
+        </div>
+    </header>
+
+    <main class="contenido-principal">
+        <div class="contenedor">
+            <div class="publicaciones">
+                <div class="publicacion">
+                    <p>
+                        <img src="./src/recursos/imagenes/usuario.png" alt="Perfil">
+                        <strong>Usuario ejemplo:</strong>
+                    </p>
+                    <div class="contenido-publicacion">Primera publicación de prueba sin PHP.</div>
+                    <small>2026-11-28 19:40:00</small>
+
+                    <div class="botones-publicacion">
+                        <button type="button" class="boton boton-me-gusta" data-id="1">
+                            <img src="./src/recursos/imagenes/like.png" alt="Me gusta">
+                            <span class="contador" id="like-count-1">0</span>
+                        </button>
+
+                        <a href="subir_comentarios.html?idpublicacion=1" class="boton">
+                            <img src="./src/recursos/imagenes/comentario.png" alt="Comentarios">
+                            <span class="contador">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="pie-principal">
+        <p>Red Social</p>
+    </footer>
+
+    <script src="./src/recursos/js/index.js"></script>
 </body>
 </html>
