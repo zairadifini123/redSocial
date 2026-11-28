@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrate - Pictexius</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-image: url('imagenes/celeste.jpg'); /* Aquí agregas la imagen de fondo */
+            background-size: cover; /* Asegura que la imagen cubra toda la pantalla */
+            background-position: center; /* Centra la imagen */
+            background-attachment: fixed; /* Fija la imagen al fondo */
+            height: 100vh; /* Asegura que el fondo cubra toda la altura de la ventana */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 400px; /* Hacer el formulario más ancho */
+            max-height: 600px; /* Ajustar la altura para evitar que se estire demasiado */
+            margin: auto;
+            padding: 2em;
+            background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco con transparencia */
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 0.8em; /* Reducir el margen inferior */
+            font-size: 1.5em; /* Ajustar el tamaño del texto */
+        }
+
+        .input-group {
+            margin-bottom: 1em; /* Aumentar el margen inferior para mayor espacio */
+        }
+
+        .input-group label {
+            display: block;
+            font-weight: bold;
+            font-size: 0.9em; /* Reducir el tamaño de la fuente */
+        }
+
+        .input-group input,
+        .input-group select {
+            width: 100%;
+            padding: 8px; /* Reducir el padding */
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 0.9em; /* Reducir el tamaño de la fuente */
+        }
+
+        .input-group input:focus,
+        .input-group select:focus {
+            border-color: #3498db;
+            outline: none;
+        }
+
+        .btn {
+            width: 100%;
+            background-color: #3498db;
+            color: white;
+            padding: 8px; /* Reducir el padding del botón */
+            border: none;
+            border-radius: 5px;
+            font-size: 1em; /* Reducir el tamaño de la fuente */
+            cursor: pointer;
+            margin-top: 15px; /* Reducir el margen superior */
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .footer a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Registrate en Pictexius</h1>
+        <form action="registro.php" method="POST">
+            <div class="input-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="input-group">
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" required>
+            </div>
+            <div class="input-group">
+                <label for="nombre_usuario">Nombre de usuario:</label>
+                <input type="text" id="nombre_usuario" name="nombre_usuario" required>
+            </div>
+            <div class="input-group">
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="input-group">
+                <label for="contraseña">Contraseña:</label>
+                <input type="password" id="contraseña" name="contraseña" required>
+            </div>
+            <div class="input-group">
+                <label for="genero">Género:</label>
+                <select id="genero" name="genero">
+                    <option value="masculino">Masculino</option>
+                    <option value="femenino">Femenino</option>
+                    <option value="otro">Otro</option>
+                    <option value="prefiero no decir">Prefiero no decir</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label for="fecha_nacimiento">Fecha de nacimiento:</label>
+                <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+            </div>
+            <button type="submit" class="btn">Registrarse</button>
+        </form>
+    </div>
+</body>
+</html>
